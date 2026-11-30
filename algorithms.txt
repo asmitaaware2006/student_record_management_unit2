@@ -1,0 +1,66 @@
+ALGORITHM DESIGN
+
+1. ADD STUDENT
+1. Start.
+2. Read the roll number.
+3. Search the collection for the same roll number.
+4. If it exists, display a duplicate warning and stop this operation.
+5. Read registration number, name, department and date of birth.
+6. Read the subject names and marks.
+7. Read attendance, contact details and club names.
+8. Create a student dictionary using strings, lists, tuples and a set.
+9. Append the dictionary to the student list.
+10. Display a success message.
+
+2. SEARCH STUDENT
+1. Start.
+2. Read the roll number.
+3. Check each student record.
+4. If a matching roll number is found, display the profile.
+5. Otherwise display "Student record not found".
+6. Stop.
+
+3. UPDATE RECORD
+1. Read the roll number.
+2. Search for the matching student.
+3. If not found, display a message and stop.
+4. Display the fields that can be updated.
+5. Read the selected field and its new value.
+6. Update the corresponding dictionary value or marks-list item.
+7. Display confirmation.
+
+4. DELETE RECORD
+1. Read the roll number.
+2. Search for the matching student.
+3. If found, remove that student dictionary from the list.
+4. Otherwise display a not-found message.
+5. Display the result.
+
+5. CALCULATE AVERAGE
+1. Read or select a student.
+2. Add all marks in the student's marks list.
+3. Divide the total by the number of marks.
+4. Display the average and corresponding grade.
+
+6. FIND HIGHEST SCORER
+1. Check whether the student list is empty.
+2. If empty, display a message.
+3. Otherwise calculate each student's average.
+4. Select the student with the largest average.
+5. Display that student's details.
+
+7. LIST BY DEPARTMENT
+1. Read a department name.
+2. Compare it with each student's department.
+3. Display all matching student records.
+4. If there are no matches, display a message.
+
+8. COUNT STUDENTS
+1. Find the length of the student list.
+2. Display the count.
+
+9. GENERATE REPORTS
+1. Read all student records.
+2. Collect department names, subject names and club names.
+3. Convert each collection into a set.
+4. Display the unique values.

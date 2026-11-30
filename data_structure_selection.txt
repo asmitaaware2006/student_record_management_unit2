@@ -1,0 +1,19 @@
+DATA STRUCTURE SELECTION REPORT
+
+1. STRINGS
+Used for student names, department names, subject names, email IDs and phone numbers. Strings are suitable for text and support methods such as strip(), title(), upper(), lower(), split() and join().
+
+2. LISTS
+Used for the full student collection, subject names and marks. Lists preserve order and can be changed. append() adds a student; pop() removes a record; loops and list comprehensions search and filter records.
+
+3. TUPLES
+Used for roll number, registration number and date of birth. These are treated as fixed identity values in this project. Tuples are ordered and immutable.
+
+4. SETS
+Used for clubs in a student profile and for unique departments, subjects and clubs in reports. Sets automatically remove duplicates. Union, intersection, difference, add() and discard() are demonstrated in the practice program.
+
+5. DICTIONARIES
+Used to store each complete student profile as key-value pairs. Keys such as "name", "department", "marks" and "contact" make each value easy to identify. Dictionary methods keys(), values(), items(), get(), update(), pop(), popitem() and clear() are demonstrated in the practice program.
+
+INTEGRATION
+The main student collection is a list of dictionaries. Each dictionary contains strings, lists, tuples, nested dictionaries and a set. This combines all five built-in data structures in one application.

@@ -1,0 +1,88 @@
+PSEUDOCODE
+
+1. MAIN PROGRAM
+START
+  CREATE empty student list
+  REPEAT
+    DISPLAY menu
+    READ choice
+    IF choice is Add THEN call Add Student
+    ELSE IF choice is Display THEN call Display Students
+    ELSE IF choice is Search THEN call Search Student
+    ELSE IF choice is Update THEN call Update Student
+    ELSE IF choice is Delete THEN call Delete Student
+    ELSE IF choice is Average THEN calculate and display average and grade
+    ELSE IF choice is Highest Scorer THEN find and display highest average
+    ELSE IF choice is Department THEN list matching students
+    ELSE IF choice is Count THEN display length of student list
+    ELSE IF choice is Reports THEN display unique collection values
+    ELSE IF choice is Exit THEN display goodbye message
+    ELSE display invalid choice
+  UNTIL choice is Exit
+STOP
+
+2. ADD STUDENT
+START
+  READ roll number
+  IF roll number already exists THEN
+    DISPLAY duplicate warning
+  ELSE
+    READ registration number, name, department and date of birth
+    READ subject names and marks
+    READ attendance, email, phone and clubs
+    CREATE student dictionary
+    STORE fixed identity values as tuples
+    STORE subjects and marks as lists
+    STORE clubs as a set
+    APPEND dictionary to student list
+    DISPLAY success message
+  END IF
+STOP
+
+3. SEARCH STUDENT
+START
+  READ roll number
+  SET found to False
+  FOR EACH student in student list
+    IF student's roll number matches THEN
+      DISPLAY student details
+      SET found to True
+      EXIT loop
+    END IF
+  END FOR
+  IF found is False THEN DISPLAY not-found message
+STOP
+
+4. UPDATE STUDENT
+START
+  READ roll number
+  FIND matching student
+  IF not found THEN DISPLAY not-found message
+  ELSE
+    DISPLAY update choices
+    READ choice and new value
+    UPDATE selected dictionary field or marks list item
+    DISPLAY confirmation
+  END IF
+STOP
+
+5. DELETE STUDENT
+START
+  READ roll number
+  FIND matching student
+  IF found THEN remove student from list
+  ELSE DISPLAY not-found message
+STOP
+
+6. AVERAGE AND GRADE
+START
+  READ marks list
+  SET average = sum of marks / number of marks
+  IF average >= 90 SET grade to A+
+  ELSE IF average >= 80 SET grade to A
+  ELSE IF average >= 70 SET grade to B
+  ELSE IF average >= 60 SET grade to C
+  ELSE IF average >= 50 SET grade to D
+  ELSE SET grade to F
+  DISPLAY average and grade
+STOP

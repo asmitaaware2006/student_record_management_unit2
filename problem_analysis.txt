@@ -1,0 +1,49 @@
+UNIT 2 — PROBLEM ANALYSIS
+Project: Student Record and Academic Management System
+
+1. Store multiple student records
+Inputs: Roll number, registration number, name, department, date of birth, subjects, marks, attendance, email, phone and clubs.
+Expected output: A complete student profile is stored and can be displayed.
+Required data: Student details and subject information.
+Suitable structures: A list stores all student dictionaries; each dictionary stores one complete profile; lists store subjects and marks; tuples store fixed identity/date values; sets store clubs.
+
+2. Search student by roll number
+Inputs: Roll number.
+Expected output: Matching student details, or "Student record not found".
+Required data: Student collection and roll number.
+Suitable structure: List of dictionaries; compare the roll-number tuple in each dictionary.
+
+3. Update student information
+Inputs: Roll number, field and new value.
+Expected output: Updated student profile or not-found message.
+Suitable structure: List for the collection and dictionary for editable fields; marks are updated in a list.
+
+4. Delete student record
+Inputs: Roll number.
+Expected output: Deleted confirmation or not-found message.
+Suitable structure: List; remove the matching dictionary by index.
+
+5. Calculate average marks
+Inputs: A student's marks list.
+Expected output: Average and grade.
+Suitable structure: List of numeric marks.
+
+6. Find highest scorer
+Inputs: All stored student records.
+Expected output: Student with the highest average marks.
+Suitable structure: List of dictionaries and a calculation over each marks list.
+
+7. List students by department
+Inputs: Department name.
+Expected output: All matching student profiles.
+Suitable structure: List comprehension over the list of dictionaries; department is a string.
+
+8. Count students
+Inputs: Student collection.
+Expected output: Number of records.
+Suitable structure: List; use its length.
+
+9. Generate collection reports
+Inputs: All student profiles.
+Expected output: Unique departments, subjects and clubs.
+Suitable structure: Sets remove duplicate values automatically.

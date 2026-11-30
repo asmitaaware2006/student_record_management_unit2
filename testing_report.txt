@@ -1,0 +1,35 @@
+TESTING REPORT
+
+Testing should be performed after running the program. The following are test cases to execute and record.
+
+| No. | Test | Input / Action | Expected result |
+|---|---|---|---|
+| 1 | Add valid student | New roll number and valid details | Student added successfully |
+| 2 | Duplicate record | Add the same roll number again | Duplicate warning; second record is rejected |
+| 3 | Display empty collection | Choose display before adding a student | No records message; no crash |
+| 4 | Search existing student | Enter a stored roll number | Correct student profile appears |
+| 5 | Search missing student | Enter an unknown roll number | Student record not found |
+| 6 | Update student | Select an existing roll number and valid field | Updated confirmation |
+| 7 | Delete student | Delete an existing roll number | Record removed |
+| 8 | Delete missing student | Enter unknown roll number | Not-found message |
+| 9 | Marks lower boundary | Enter 0 | Accepted |
+| 10 | Marks upper boundary | Enter 100 | Accepted |
+| 11 | Marks outside range | Enter 101 or -1 | Rejected and asks again |
+| 12 | Invalid numeric input | Enter letters for marks | Error message; program continues |
+| 13 | Highest scorer | Add at least two students with different averages | Student with highest average is displayed |
+| 14 | Department filter | Enter a department with matching records | Only matching students appear |
+| 15 | Count records | Add two students and select count | Count is 2 |
+| 16 | Unique reports | Add repeated departments/subjects | Each value appears once in set report |
+
+DRY-RUN EXAMPLE
+Marks: 90, 80, 70
+Total = 90 + 80 + 70 = 240
+Number of subjects = 3
+Average = 240 / 3 = 80
+Expected grade = A
+
+OBSERVATION
+The list stores multiple student dictionaries. Each dictionary combines text, lists, tuples, nested contact information and a set of clubs. Sets remove repeated report values. Invalid numeric entries are handled without terminating the program.
+
+IMPORTANT
+Run each test on your computer and update this report with the actual result (Pass/Fail). Do not claim a test passed until you have performed it.
